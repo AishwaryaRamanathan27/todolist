@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskOrbit - Dynamic Task Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <h1>TaskOrbit</h1>
+            </div>
+            <p class="tagline">A dynamic task management web application to create, manage, and track tasks efficiently</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-plus"></i>
+                    <span>Add new tasks instantly</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-edit"></i>
+                    <span>Edit existing tasks</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Mark tasks as completed</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-trash"></i>
+                    <span>Delete tasks</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-filter"></i>
+                    <span>Filter tasks</span>
+                </div>
+            </div>
+        </header>
+        
+        <main class="app-container">
+            <div class="app-header">
+                <h2><i class="fas fa-rocket"></i> Task Dashboard</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-value" id="total-tasks">0</span>
+                        <span class="stat-label">Total Tasks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="completed-tasks">0</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="pending-tasks">0</span>
+                        <span class="stat-label">Pending</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="add-task-container">
+                <form class="task-form" id="task-form">
+                    <input type="text" class="task-input" id="task-input" placeholder="Enter a new task..." required autocomplete="off">
+                    <button type="submit" class="btn btn-primary" id="add-task-btn">
+                        <i class="fas fa-plus"></i> <span class="btn-text">Add Task</span>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="filters">
+                <span class="filter-label">Filter tasks:</span>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+            
+            <div class="tasks-container">
+                <ul class="task-list" id="task-list">
+                    <!-- Tasks will be dynamically added here -->
+                </ul>
+                
+                <div class="empty-state" id="empty-state">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>No tasks yet</h3>
+                    <p>Add a new task using the form above to get started!</p>
+                </div>
+            </div>
+        </main>
+        
+        <div class="mobile-instructions">
+            <p><strong>💡 Tip:</strong> Tap and hold a task to quickly mark as complete or delete.</p>
+        </div>
+        
+        <div class="instructions desktop-instructions">
+            <h3><i class="fas fa-info-circle"></i> How to Use TaskOrbit</h3>
+            <ul>
+                <li><strong>Add a task:</strong> Type in the input field and click "Add Task" or press Enter</li>
+                <li><strong>Complete a task:</strong> Click the checkbox next to a task to mark it as completed</li>
+                <li><strong>Edit a task:</strong> Click the edit icon (pencil) to modify a task</li>
+                <li><strong>Delete a task:</strong> Click the delete icon (trash) to remove a task</li>
+                <li><strong>Filter tasks:</strong> Use the filter buttons to view all, pending, or completed tasks</li>
+                <li><strong>Data persistence:</strong> All tasks are automatically saved to your browser's local storage</li>
+            </ul>
+            <p><strong>Note:</strong> This app works entirely in your browser - no backend or database required!</p>
+        </div>
+        
+        <footer>
+            <p>TaskOrbit &copy; 2026 | Built with HTML, CSS, and JavaScript | Perfect for College Projects, GitHub, or Resume</p>
+            <p>Core Concepts: DOM Manipulation, Event Handling, Local Storage (CRUD), Flexbox/Grid, Responsive Design</p>
+        </footer>
+    </div>
+
+    <script src="../todo.js"></script>
+</body>
+</html>
